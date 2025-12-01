@@ -18,14 +18,7 @@ class _HomepageState extends State<Homepage> {
 
   @override
   Widget build(BuildContext context) {
-    return Scaffold(
-      appBar: AppBar(
-        title:Text("TEXTFIELD",style: TextStyle( fontSize: 40,fontWeight: FontWeight.bold,
-          color: Colors.pink),) ,
-          centerTitle: true,
-
-      ),
-      body: Center(
+    return Center(
         child:
       Column(
         children: [
@@ -67,7 +60,7 @@ class _HomepageState extends State<Homepage> {
         child: Text('Print',style: TextStyle(color: Colors.white),)),
         ],
       ),
-      ),
+
     );
   }
 }

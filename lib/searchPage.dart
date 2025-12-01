@@ -4,14 +4,7 @@ class Searchpage extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return Scaffold(
-      appBar: AppBar(
-        title:Text("LISTVIEW",style: TextStyle( fontSize: 40,fontWeight: FontWeight.bold,
-        color: Colors.pink),) ,
-        centerTitle: true,
-
-      ),
-      body: ListView(
+    return ListView(
         children: [
           ListTile(
             leading:Icon(Icons.home) ,
@@ -107,7 +100,7 @@ Divider(),
 
 
         ],
-      ),
+
     );
   }
 }

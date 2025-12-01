@@ -23,13 +23,13 @@ class _IndexPageState extends State<IndexPage> {
   String _gettitle(int index){
     switch (index){
       case 0:
-        return 'الصفحة الرئيسية';
+        return "TEXTFIELD";
       case 1:
-        return 'صفحة البحث';
+        return "LISTVIEW";
       case 2:
-        return 'صفحة الاعدادات';
+        return 'SETTINGPAGE';
       case 3:
-        return 'صفحة الحساب';
+        return "ACCOUNTPAGE" ;
       default :
         return 'data';
     }
@@ -37,7 +37,13 @@ class _IndexPageState extends State<IndexPage> {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      appBar: AppBar(),
+      appBar: AppBar( title: Text(_gettitle(indexPage),
+          style: TextStyle( fontSize: 40,fontWeight: FontWeight.bold,
+              color: Colors.pink),
+
+
+      ),
+        centerTitle: true,),
       body:  IndexedStack(
         index: indexPage,
         children: pages,
